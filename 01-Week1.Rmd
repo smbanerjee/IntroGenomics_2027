@@ -1,7 +1,7 @@
 ---
 title: "01-Week1.Rmd"
-author: "Katie Erickson"
-date: "2026-01-06"
+author: "Shreya Banerjee"
+date: "2026-12-10"
 output:
   bookdown::html_book:
     toc: yes
@@ -16,7 +16,7 @@ knitr::opts_chunk$set(comment = "#>", echo = TRUE, fig.width=6)
 
 Welcome to Introduction to Genomics in Natural Populations at UC Davis!
 
-This class has code modified from the Data Carpentry's introduction to the shell tutorial, which can be found here: <https://datacarpentry.github.io/shell-genomics/01-introduction.html>. This tutorial is also modified from previous tutorials compiled by Serena Caplins (<https://baylab.github.io/MarineGenomics/>) and Maddie Armstrong (<https://baylab.github.io/IntroGenomics/>)
+This class has code modified from the Data Carpentry's introduction to the shell tutorial, which can be found here: <https://datacarpentry.github.io/shell-genomics/01-introduction.html>. This tutorial is also modified from previous tutorials compiled by Serena Caplins (<https://baylab.github.io/MarineGenomics/>), Maddie Armstrong (<https://baylab.github.io/IntroGenomics/>), and Katie Erickson (<https://kericksonbio.github.io/IntroGenomics/>).
 
 ## Learning Objectives
 -   Assess current knowledge by taking the Pre-class assessment (link on syllabus)
