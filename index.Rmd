@@ -11,17 +11,17 @@ description: " "
 Wednesdays 12:10-2:00pm, Storer 1350
 Office Hours: TBD
 
-Instructors:  Rachael Bay (rbay@ucdavis.edu) & Katie Erickson (kerickson@ucdavis.edu)
+Instructors:  Rachael Bay (rbay@ucdavis.edu) & Shreya Banerjee (smbanerj@ucdavis.edu)
 
 ![Class Schedule](./figs/schedule.png)
 
 ## Course Learning Objectives
-In this course we will focus on the rapidly developing field of genomics and explore examples across marine and terrestrial systems. Students will gain hands-on coding skills in command-line and R. By the end of this class, students will be able to use HPC computing resources at UC Davis, write basic scripts in bash and perform genomic analyses modifying template scripts in R. Students will also be able to describe the general bioinformatics pipeline and  evaluate figures from published literature.quired, and is also your first book chapter. It will be the homepage when you render the book.
+In this course we will focus on the rapidly developing field of genomics and explore examples across marine and terrestrial systems. Students will gain hands-on coding skills in command-line and R. By the end of this class, students will be able to use HPC computing resources at UC Davis, write basic scripts in bash, and perform genomic analyses modifying template scripts in R. Students will also be able to describe the general bioinformatics pipeline and  evaluate figures from published literature.
 
 ## Meet your instructors!
 
-Katie Erickson, PhD student, co-instructor (kerickson@ucdavis.edu)-- [Website](https://kericksonbio.github.io/)
-![](./figs/Katie_headshot.jpg)
+Shreya Banerjee, PhD student, co-instructor (smbanerj@ucdavis.edu) 
+![](./figs/shreya_w_limpet2.jpg)
 
 Rachael Bay, Assistant Professor, co-instructor (rbay@ucdavis.edu)-- [Website](https://baylab.github.io/).
 ![](./figs/Rachael.jpg)
