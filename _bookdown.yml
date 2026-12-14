@@ -3,3 +3,8 @@ language:
   ui:
     chapter_name: " "
 output_dir: "docs"
+
+rmd_files:
+  - index.Rmd
+  - 01-Week1.Rmd
+  - 02-Week2.Rmd
