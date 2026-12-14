@@ -26,7 +26,7 @@ This class has code modified from the Data Carpentry's introduction to the shell
 
 ## How to access the shell via Farm OnDemand
 Instructions on how to get your terminal window running are on this PDF and we will walk through this together in class:
-<https://canvas.ucdavis.edu/courses/1061172/files?preview=29704214>
+<https://canvas.ucdavis.edu/courses/1132713/files?preview=32919396>
 
 ## Navigating your file system
 
@@ -47,7 +47,7 @@ $ pwd
 ```
 
 ``` html
-/home/klerick
+/home/smbanerj
 ```
 
 Let’s look at how our file system is organized. We can see what files and subdirectories are in this directory by running `ls`, which stands for “list”. It may show other things than just the directories listed below if you have been in Farm before (which is why mine looks different below)
@@ -131,7 +131,7 @@ We will now each make our own directory in the eve198-genomics directory so that
 To make a new directory type the command `mkdir` followed by the name of the directory, in this case 'kerickson'. You can do your ucdavis email name or your first intial and last name, just make sure it is specific to you.
 
 ``` html
-$ mkdir kerickson
+$ mkdir shreyabanerjee
 ```
 
 Check that it's there with ls. As other people make directories those will pop up too!
@@ -141,7 +141,7 @@ $ ls
 ```
 
 ``` html
-kerickson week1_activity
+shreyabanerjee week1_activity
 ```
 
 ## Full vs Relative Paths
@@ -158,7 +158,7 @@ $ pwd
 You should see home/'yourusername':
 
 ``` html
-/home/klerick
+/home/smbanerj
 ```
 
 This is the full name of your home directory. This tells me that I are in a directory called `klerick`, and yours will be named with your username. This directory sits inside a directory called home which sits inside the very top directory in the hierarchy. The very top of the hierarchy is a directory called `/` which is usually referred to as the `root` directory. So, to summarize: `klerick` is a directory in `home` which is a directory in /. More on `root` and `home` in the next section.
@@ -172,7 +172,7 @@ $ cd /group/rbaygrp/eve198-genomics
 This jumps several levels to the class directory. Now go back to the home directory.
 
 ``` html
-$ cd 
+$ cd ~
 ```
 
 But you can't  navigate to the class directory using this command:
@@ -189,7 +189,7 @@ A relative path is like getting directions from someone on the street. They tell
 Now navigate inside of your individual directory and run the command 'ls'.
 
 ``` html
-$ cd mlarmstrong
+$ cd smbanerj
 $ ls
 ```
 
@@ -252,7 +252,7 @@ We now know how to move around our file system using the command line. This give
 ## Group Work Activity- Treasure Hunt!
 Let's practice moving around in directories. Form a small group with nearby classmates but make sure everyone practices navigating on their own computer.
 
-Start in your home directory. Then navigate to the week1_activity directory in the eve198-genomics directory. Move around directories until you find a directory with the scientific name of the Wolverine (which you can google the name)! Once you find it, copy the full path to that directory and screenshot the contents of the directory. Submit both the full path and the screenshot on canvas under the 'Assignments' tab for 'Week 1: Treasure Hunt'.
+Start in your home directory. Then navigate to the week1_activity directory in the eve198-genomics directory. Move around directories until you find a directory with the scientific name of the Wolverine (you can google the name you can google the name so you kow what you are looking for)! Once you find it, copy the full path to that directory and screenshot the contents of the directory. Submit both the full path and the screenshot on canvas under the 'Assignments' tab for 'Week 1: Treasure Hunt'.
 
 If you cannot access the folder on farm, you can download the activity to your computer,
 but be sure to use the command line rather than your computer's GUI to find the files!
