@@ -252,7 +252,7 @@ We now know how to move around our file system using the command line. This give
 ## Group Work Activity- Treasure Hunt!
 Let's practice moving around in directories. Form a small group with nearby classmates but make sure everyone practices navigating on their own computer.
 
-Start in your home directory. Then navigate to the week1_activity directory in the eve198-genomics directory. Move around directories until you find a directory with the scientific name of the Wolverine (you can google the name you can google the name so you kow what you are looking for)! Once you find it, copy the full path to that directory and screenshot the contents of the directory. Submit both the full path and the screenshot on canvas under the 'Assignments' tab for 'Week 1: Treasure Hunt'.
+Start in your home directory. Then navigate to the week1_activity directory in the eve198-genomics directory. Move around directories until you find a directory with the scientific name of the Wolverine (you can google the name so you kow what you are looking for)! Once you find it, copy the full path to that directory and screenshot the contents of the directory. Submit both the full path and the screenshot on canvas under the 'Assignments' tab for 'Week 1: Treasure Hunt'.
 
 If you cannot access the folder on farm, you can download the activity to your computer,
 but be sure to use the command line rather than your computer's GUI to find the files!
